@@ -1,0 +1,22 @@
+[
+  {"numero": 1, "titulo": "El asombro: de qué está hecho el mundo", "epoca": "Grecia, s. VII–V a. C.", "autores": "Tales, Anaximandro, Pitágoras, Heráclito, Parménides, Demócrito"},
+  {"numero": 2, "titulo": "La India: el yo, el sufrimiento y la liberación", "epoca": "India, s. VIII a. C.–III d. C.", "autores": "Upanishads, Buda, Nagarjuna"},
+  {"numero": 3, "titulo": "China: orden, armonía y camino", "epoca": "China, s. VI–III a. C.", "autores": "Confucio, Lao Tse, Mencio, Zhuangzi"},
+  {"numero": 4, "titulo": "La plaza de Atenas: sofistas y Sócrates", "epoca": "Grecia, s. V a. C.", "autores": "Protágoras, Gorgias, Sócrates"},
+  {"numero": 5, "titulo": "Platón: el mundo de las Ideas", "epoca": "Grecia, s. IV a. C.", "autores": "Platón"},
+  {"numero": 6, "titulo": "Aristóteles: la filosofía con los pies en la tierra", "epoca": "Grecia, s. IV a. C.", "autores": "Aristóteles"},
+  {"numero": 7, "titulo": "Cómo vivir bien: el Helenismo", "epoca": "Grecia y Roma, s. IV a. C.–II d. C.", "autores": "Epicuro, Zenón de Citio, Séneca, Epicteto, Marco Aurelio, Pirrón"},
+  {"numero": 8, "titulo": "Fe y razón: los primeros cristianos", "epoca": "s. II–VI", "autores": "Plotino, san Agustín, Boecio"},
+  {"numero": 9, "titulo": "La Edad Media: tres religiones, una razón", "epoca": "s. IX–XIV", "autores": "Avicena, Averroes, Maimónides, Tomás de Aquino, Ockham"},
+  {"numero": 10, "titulo": "El Renacimiento: el ser humano en el centro", "epoca": "s. XV–XVI", "autores": "Erasmo, Maquiavelo, Moro, Montaigne"},
+  {"numero": 11, "titulo": "El racionalismo: la razón lo puede todo", "epoca": "s. XVII", "autores": "Descartes, Spinoza, Leibniz"},
+  {"numero": 12, "titulo": "El empirismo: todo empieza en los sentidos", "epoca": "s. XVII–XVIII", "autores": "Locke, Berkeley, Hume"},
+  {"numero": 13, "titulo": "El contrato social y la Ilustración", "epoca": "s. XVII–XVIII", "autores": "Hobbes, Locke, Montesquieu, Rousseau, Voltaire"},
+  {"numero": 14, "titulo": "Kant: el árbitro de la razón", "epoca": "s. XVIII", "autores": "Kant"},
+  {"numero": 15, "titulo": "El idealismo alemán y la historia", "epoca": "s. XIX", "autores": "Fichte, Schelling, Hegel"},
+  {"numero": 16, "titulo": "Los rebeldes del siglo XIX", "epoca": "s. XIX", "autores": "Schopenhauer, Kierkegaard, Marx, Nietzsche"},
+  {"numero": 17, "titulo": "Utilidad y práctica: utilitaristas y pragmatistas", "epoca": "s. XIX–XX", "autores": "Bentham, Mill, Peirce, James, Dewey"},
+  {"numero": 18, "titulo": "Existencia y conciencia", "epoca": "s. XX", "autores": "Husserl, Heidegger, Ortega y Gasset, Sartre, Beauvoir, Camus"},
+  {"numero": 19, "titulo": "El giro del lenguaje y la ciencia", "epoca": "s. XX", "autores": "Frege, Russell, Wittgenstein, Popper, Kuhn"},
+  {"numero": 20, "titulo": "La filosofía hoy", "epoca": "s. XX–XXI", "autores": "Arendt, Rawls, Foucault, Habermas, Singer, Nussbaum, Escuela de Kioto, Byung-Chul Han, ética de la IA"}
+]

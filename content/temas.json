@@ -1,0 +1,13 @@
+[
+  {"slug": "metafisica", "nombre": "Metafísica", "pregunta": "¿Qué es, en el fondo, la realidad?"},
+  {"slug": "naturaleza", "nombre": "Naturaleza y cosmos", "pregunta": "¿De qué está hecho el mundo y cómo funciona?"},
+  {"slug": "conocimiento", "nombre": "Conocimiento", "pregunta": "¿Qué podemos saber y cómo?"},
+  {"slug": "etica", "nombre": "Ética", "pregunta": "¿Cómo debemos vivir?"},
+  {"slug": "politica", "nombre": "Política", "pregunta": "¿Cómo debemos organizarnos juntos?"},
+  {"slug": "estetica", "nombre": "Estética", "pregunta": "¿Qué es la belleza y para qué sirve el arte?"},
+  {"slug": "yo", "nombre": "El yo y la mente", "pregunta": "¿Quién soy yo?"},
+  {"slug": "religion", "nombre": "Dios y religión", "pregunta": "¿Qué hay de lo divino?"},
+  {"slug": "logica", "nombre": "Lógica y lenguaje", "pregunta": "¿Cómo razonamos bien?"},
+  {"slug": "ciencia", "nombre": "Ciencia y matemáticas", "pregunta": "¿Cómo se explica el mundo con rigor?"},
+  {"slug": "muerte", "nombre": "La muerte y el sentido", "pregunta": "¿Qué sentido tiene vivir y morir?"}
+]
