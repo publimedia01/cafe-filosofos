@@ -39,7 +39,7 @@ export default function Mapa() {
           ))}
           {aristas.map(([a, b], k) => {
             const p = pos[a], q = pos[b];
-            const mx = (p.x + q.x) / 2, my = Math.min(p.y, q.y) - 40 - Math.abs(q.x - p.x) * 0.08;
+            const mx = (p.x + q.x) / 2, my = Math.max(12, Math.min(p.y, q.y) - 40 - Math.abs(q.x - p.x) * 0.08);
             return <path key={k} d={`M${p.x + 8},${p.y} Q${mx},${my} ${q.x - 10},${q.y}`} fill="none" stroke="#c9ad94" strokeWidth="1.4" markerEnd="url(#flecha)" />;
           })}
           {fs.map((f) => {
