@@ -67,5 +67,20 @@
  "rousseau": "Rousseau",
  "gramsci": "Antonio Gramsci",
  "newton": "Isaac Newton",
- "locke": "John Locke"
+ "locke": "John Locke",
+ "husserl": "Husserl",
+ "chomsky": "Noam Chomsky",
+ "ryle": "Gilbert Ryle",
+ "putnam": "Hilary Putnam",
+ "goethe": "Goethe",
+ "einstein": "Albert Einstein",
+ "damasio": "Antonio Damasio",
+ "deleuze": "Gilles Deleuze",
+ "frege": "Gottlob Frege",
+ "russell": "Bertrand Russell",
+ "wiener": "Norbert Wiener",
+ "unamuno": "Miguel de Unamuno",
+ "mach": "Ernst Mach",
+ "smith": "Adam Smith",
+ "bentham": "Jeremy Bentham"
 }
