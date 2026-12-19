@@ -1,5 +1,6 @@
 ---
 nombre: "Tomás de Aquino"
+corto: "Tomás de Aquino"
 fechas: "1225–1274"
 anio: 1225
 region: "Europa (Italia y París)"

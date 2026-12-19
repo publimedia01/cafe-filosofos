@@ -48,7 +48,7 @@ export default function Mapa() {
               <Link key={f.slug} href={`/filosofo/${f.slug}`}>
                 <g style={{ cursor: "pointer" }}>
                   <circle cx={p.x} cy={p.y} r="7" fill="#9a4a2c" />
-                  <text x={p.x} y={p.y + 24} textAnchor="middle" fontFamily="Georgia, serif" fontSize="13.5" fill="#2b2521">{f.nombre.split(" (")[0].replace(/ de [A-ZÁÉÍÓÚ].*$/, "")}</text>
+                  <text x={p.x} y={p.y + 24} textAnchor="middle" fontFamily="Georgia, serif" fontSize="13.5" fill="#2b2521">{f.corto ?? f.nombre.split(" (")[0].replace(/ de [A-ZÁÉÍÓÚ].*$/, "")}</text>
                   <text x={p.x} y={p.y + 39} textAnchor="middle" fontFamily="sans-serif" fontSize="10.5" fill="#6b5f55">{f.fechas.split(" (")[0]}</text>
                 </g>
               </Link>

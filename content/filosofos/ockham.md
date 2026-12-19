@@ -1,5 +1,6 @@
 ---
 nombre: "Guillermo de Ockham"
+corto: "Ockham"
 fechas: "c. 1287–1347"
 anio: 1287
 region: "Europa (Inglaterra y Múnich)"
