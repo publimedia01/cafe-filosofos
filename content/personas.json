@@ -57,5 +57,15 @@
  "wittgenstein": "Wittgenstein",
  "arendt": "Hannah Arendt",
  "dante": "Dante",
- "chaucer": "Geoffrey Chaucer"
+ "chaucer": "Geoffrey Chaucer",
+ "kant": "Kant",
+ "spinoza": "Spinoza",
+ "vitoria": "Francisco de Vitoria",
+ "maritain": "Jacques Maritain",
+ "sartre": "Jean-Paul Sartre",
+ "hobbes": "Thomas Hobbes",
+ "rousseau": "Rousseau",
+ "gramsci": "Antonio Gramsci",
+ "newton": "Isaac Newton",
+ "locke": "John Locke"
 }
