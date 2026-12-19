@@ -1,5 +1,6 @@
 ---
 nombre: "Zenón de Citio"
+corto: "Zenón de Citio"
 fechas: "c. 334–262 a. C."
 anio: -334
 region: "Grecia (Atenas, nacido en Chipre)"

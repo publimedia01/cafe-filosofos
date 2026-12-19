@@ -1,5 +1,6 @@
 ---
 nombre: "Isabel de Bohemia"
+corto: "Isabel de Bohemia"
 fechas: "1618–1680"
 anio: 1618
 region: "Europa (Países Bajos y Alemania)"

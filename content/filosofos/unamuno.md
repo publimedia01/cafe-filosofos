@@ -1,5 +1,6 @@
 ---
 nombre: "Miguel de Unamuno"
+corto: "Unamuno"
 fechas: "1864–1936"
 anio: 1864
 region: "Europa (España)"

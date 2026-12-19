@@ -1,5 +1,6 @@
 ---
 nombre: "Olympe de Gouges"
+corto: "Olympe de Gouges"
 fechas: "1748–1793"
 anio: 1748
 region: "Europa (París)"

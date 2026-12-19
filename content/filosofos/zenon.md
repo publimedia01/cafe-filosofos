@@ -1,5 +1,6 @@
 ---
 nombre: "Zenón de Elea"
+corto: "Zenón de Elea"
 fechas: "c. 490–430 a. C."
 anio: -490
 region: "Grecia (sur de Italia)"

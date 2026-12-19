@@ -1,5 +1,6 @@
 ---
 nombre: "Michel de Montaigne"
+corto: "Montaigne"
 fechas: "1533–1592"
 anio: 1533
 region: "Europa (Burdeos)"

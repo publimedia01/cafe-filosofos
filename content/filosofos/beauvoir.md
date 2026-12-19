@@ -1,5 +1,6 @@
 ---
 nombre: "Simone de Beauvoir"
+corto: "Beauvoir"
 fechas: "1908–1986"
 anio: 1908
 region: "Europa (Francia)"
