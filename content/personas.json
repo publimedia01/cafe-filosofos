@@ -6,7 +6,7 @@
  "lucrecio": "Lucrecio",
  "hegel": "Hegel",
  "nietzsche": "Nietzsche",
- "marx": "Marx",
+ "marx": "Karl Marx",
  "galileo": "Galileo Galilei",
  "kepler": "Johannes Kepler",
  "copernico": "Nicolás Copérnico",
@@ -82,5 +82,14 @@
  "unamuno": "Miguel de Unamuno",
  "mach": "Ernst Mach",
  "smith": "Adam Smith",
- "bentham": "Jeremy Bentham"
+ "bentham": "Jeremy Bentham",
+ "madison": "James Madison",
+ "zola": "Émile Zola",
+ "robespierre": "Robespierre",
+ "rawls": "John Rawls",
+ "mill": "John Stuart Mill",
+ "beauvoir": "Simone de Beauvoir",
+ "fichte": "Fichte",
+ "schelling": "Schelling",
+ "habermas": "Jürgen Habermas"
 }
